@@ -1,0 +1,25 @@
+[Neo(10), Trinity(20), Morpheus(30), Smith(32)]
+Neo -> desapareix a edat 21, expedició 11
+Trinity -> desapareix a edat 26, expedició 6
+Morpheus -> desapareix a edat 31, expedició 1
+Smith -> desapareix a edat 32, expedició 0
+[Frodo(15), Sam(25), Gandalf(45)]
+Frodo -> desapareix a edat 30, expedició 15
+Sam -> desapareix a edat 35, expedició 10
+Gandalf -> desapareix a edat 45, expedició 0
+[Mario(10), Luigi(20), Peach(30), Bowser(40), Toad(50)]
+Mario -> desapareix a edat 35, expedició 25
+Luigi -> desapareix a edat 40, expedició 20
+Peach -> desapareix a edat 45, expedició 15
+Bowser -> desapareix a edat 50, expedició 10
+Toad -> desapareix a edat 55, expedició 5
+[Link(14), Zelda(28)]
+Link -> desapareix a edat 21, expedició 7
+Zelda -> desapareix a edat 28, expedició 0
+[Cloud(0), Tifa(20), Barret(40), Aerith(60), Sephiroth(78), Zack(80)]
+Cloud -> desapareix a edat 40, expedició 40
+Tifa -> desapareix a edat 50, expedició 30
+Barret -> desapareix a edat 60, expedició 20
+Aerith -> desapareix a edat 70, expedició 10
+Sephiroth -> desapareix a edat 79, expedició 1
+Zack -> desapareix a edat 80, expedició 0

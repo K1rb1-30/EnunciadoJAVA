@@ -1,0 +1,18 @@
+[Gustave(20), Lune(26), Maelle(30), Sciel(10), Verso(28)]
+Gustave -> desapareix a edat 25, expedició 5
+Lune -> desapareix a edat 28, expedició 2
+Maelle -> desapareix a edat 30, expedició 0
+Sciel -> desapareix a edat 20, expedició 10
+Verso -> desapareix a edat 29, expedició 1
+[Renoir(30), Aline(40), Clea(20)]
+Renoir -> desapareix a edat 35, expedició 5
+Aline -> desapareix a edat 40, expedició 0
+Clea -> desapareix a edat 30, expedició 10
+[Monoco(0), Esquie(48)]
+Monoco -> desapareix a edat 25, expedició 25
+Esquie -> desapareix a edat 49, expedició 1
+[Julie(50), Simon(98), Alicia(0), Verso2(100)]
+Julie -> desapareix a edat 75, expedició 25
+Simon -> desapareix a edat 99, expedició 1
+Alicia -> desapareix a edat 50, expedició 50
+Verso2 -> desapareix a edat 100, expedició 0
